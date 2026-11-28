@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="44" viewBox="0 -8 240 44" fill="none">
   <defs><filter id="glow" x="-100%" y="-80%" width="300%" height="260%"><feGaussianBlur stdDeviation="2"/></filter></defs>
-  <path d="M-10 2Q30 17 60 5t60 0 60 0 70-3" stroke="#092e25" stroke-width="2"/>
-  <path d="m20 10 1 7m39-12 1 7m39-12 1 7m39 1 1 7m39-10 1 7m39-9 1 7" stroke="#092e25" stroke-width="2"/>
+  <!-- Matching endpoint heights and horizontal tangents make the tile seamless. -->
+  <path d="M0 2C20 2 20 10 40 10S60 0 80 0 100 0 120 0 140 9 160 9 180 3 200 3 220 2 240 2" stroke="#092e25" stroke-width="2"/>
+  <path d="m20 6 1 11M60 5l1 7M100 0l1 7M140 4.5l1 10.5M180 6l1 6M220 2.5l1 7.5" stroke="#092e25" stroke-width="2"/>
   <g filter="url(#glow)" opacity=".85">
     <ellipse cx="21" cy="22" rx="6" ry="8" fill="#ff738e"/><ellipse cx="61" cy="17" rx="6" ry="8" fill="#ffda7c"/>
     <ellipse cx="101" cy="12" rx="6" ry="8" fill="#92f0bd"/><ellipse cx="141" cy="21" rx="6" ry="8" fill="#9edbff"/>
