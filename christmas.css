@@ -48,9 +48,9 @@
 .md-header::after {
   content: "";
   display: block;
-  height: 44px;
+  height: 52px;
   pointer-events: none;
-  background: url("assets/christmas-lights.svg") repeat-x center top / 240px 44px;
+  background: url("assets/christmas-lights.svg") repeat-x center top / 720px 52px;
 }
 
 /* Sparse, stationary snowflakes behind the page. Keep the existing watermark. */
